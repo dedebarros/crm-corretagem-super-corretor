@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-01T00:13:27.995703+00:00",
+  "atualizadoEm": "2026-12-02T09:16:58.901232+00:00",
   "modalidades": {
     "mercado_tr": {
       "competencia": "2026-10",
       "modalidade": "Financiamento imobiliário com taxas de mercado - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-01T00:13:27.452898+00:00",
+      "consultadoEm": "2026-12-02T09:16:57.456796+00:00",
       "bancos": [
         {
           "instituicao": "BCO DO EST. DO PA S.A.",
@@ -83,7 +83,7 @@
     "regulado_tr": {
       "competencia": "2026-10",
       "modalidade": "Financiamento imobiliário com taxas reguladas - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-01T00:13:27.995673+00:00",
+      "consultadoEm": "2026-12-02T09:16:58.901205+00:00",
       "bancos": [
         {
           "instituicao": "CAIXA ECONOMICA FEDERAL",
