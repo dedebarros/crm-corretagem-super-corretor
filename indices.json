@@ -1,12 +1,12 @@
 {
   "dados": {
     "selic": {
-      "data": "15/12/2026",
+      "data": "16/12/2026",
       "valor": "13.75",
       "fonte": "Banco Central"
     },
     "cdi": {
-      "data": "11/12/2026",
+      "data": "14/12/2026",
       "valor": "0.050788",
       "fonte": "Banco Central"
     },
@@ -16,10 +16,10 @@
       "fonte": "Banco Central"
     },
     "tr": {
-      "data": "11/12/2026",
-      "valor": "0.1103",
+      "data": "14/12/2026",
+      "valor": "0.1690",
       "fonte": "Banco Central"
     }
   },
-  "atualizadoEm": "2026-12-15T08:50:42.522474+00:00"
+  "atualizadoEm": "2026-12-16T05:07:46.880269+00:00"
 }

@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-15T08:50:43.269859+00:00",
+  "atualizadoEm": "2026-12-16T05:07:48.216788+00:00",
   "modalidades": {
     "mercado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas de mercado - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-15T08:50:42.926408+00:00",
+      "consultadoEm": "2026-12-16T05:07:47.942394+00:00",
       "bancos": [
         {
           "instituicao": "APE POUPEX",
@@ -23,6 +23,12 @@
           "cnpj8": "28127603",
           "taxaAnual": 10.79,
           "taxaMensal": 0.86
+        },
+        {
+          "instituicao": "BCO DO EST. DE SE S.A.",
+          "cnpj8": "13009717",
+          "taxaAnual": 10.93,
+          "taxaMensal": 0.87
         },
         {
           "instituicao": "BANCO COOPERATIVO SICREDI",
@@ -59,7 +65,7 @@
     "regulado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas reguladas - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-15T08:50:43.269830+00:00",
+      "consultadoEm": "2026-12-16T05:07:48.216762+00:00",
       "bancos": [
         {
           "instituicao": "CAIXA ECONOMICA FEDERAL",
@@ -74,10 +80,22 @@
           "taxaMensal": 0.78
         },
         {
+          "instituicao": "BCO DO EST. DO PA S.A.",
+          "cnpj8": "04913711",
+          "taxaAnual": 10.08,
+          "taxaMensal": 0.8
+        },
+        {
           "instituicao": "BCO DO ESTADO DO RS S.A.",
           "cnpj8": "92702067",
           "taxaAnual": 10.4,
           "taxaMensal": 0.83
+        },
+        {
+          "instituicao": "BCO DO EST. DE SE S.A.",
+          "cnpj8": "13009717",
+          "taxaAnual": 10.52,
+          "taxaMensal": 0.84
         },
         {
           "instituicao": "BANCO COOPERATIVO SICREDI",
