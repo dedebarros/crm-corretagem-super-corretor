@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-16T05:07:48.216788+00:00",
+  "atualizadoEm": "2026-12-16T20:23:09.657433+00:00",
   "modalidades": {
     "mercado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas de mercado - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-16T05:07:47.942394+00:00",
+      "consultadoEm": "2026-12-16T20:23:08.875101+00:00",
       "bancos": [
         {
           "instituicao": "APE POUPEX",
@@ -55,6 +55,12 @@
           "taxaMensal": 0.98
         },
         {
+          "instituicao": "BCO BRADESCO S.A.",
+          "cnpj8": "60746948",
+          "taxaAnual": 12.65,
+          "taxaMensal": 1.0
+        },
+        {
           "instituicao": "BCO DO BRASIL S.A.",
           "cnpj8": "00000000",
           "taxaAnual": 14.05,
@@ -65,7 +71,7 @@
     "regulado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas reguladas - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-16T05:07:48.216762+00:00",
+      "consultadoEm": "2026-12-16T20:23:09.657409+00:00",
       "bancos": [
         {
           "instituicao": "CAIXA ECONOMICA FEDERAL",
@@ -114,6 +120,12 @@
           "cnpj8": "00000000",
           "taxaAnual": 10.86,
           "taxaMensal": 0.86
+        },
+        {
+          "instituicao": "BCO BRADESCO S.A.",
+          "cnpj8": "60746948",
+          "taxaAnual": 11.8,
+          "taxaMensal": 0.93
         },
         {
           "instituicao": "BCO SANTANDER (BRASIL) S.A.",
