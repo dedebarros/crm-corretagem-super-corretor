@@ -1,10 +1,10 @@
 {
-  "atualizadoEm": "2026-12-23T18:02:44.691486+00:00",
+  "atualizadoEm": "2026-12-24T17:52:12.086934+00:00",
   "modalidades": {
     "mercado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas de mercado - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-23T18:02:44.058222+00:00",
+      "consultadoEm": "2026-12-24T17:52:11.547535+00:00",
       "bancos": [
         {
           "instituicao": "APE POUPEX",
@@ -83,7 +83,7 @@
     "regulado_tr": {
       "competencia": "2026-11",
       "modalidade": "Financiamento imobiliário com taxas reguladas - Pós-fixado referenciado em TR",
-      "consultadoEm": "2026-12-23T18:02:44.691459+00:00",
+      "consultadoEm": "2026-12-24T17:52:12.086911+00:00",
       "bancos": [
         {
           "instituicao": "CAIXA ECONOMICA FEDERAL",
