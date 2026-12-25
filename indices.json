@@ -1,7 +1,7 @@
 {
   "dados": {
     "selic": {
-      "data": "24/12/2026",
+      "data": "25/12/2026",
       "valor": "13.75",
       "fonte": "Banco Central"
     },
@@ -21,5 +21,5 @@
       "fonte": "Banco Central"
     }
   },
-  "atualizadoEm": "2026-12-24T17:52:10.922203+00:00"
+  "atualizadoEm": "2026-12-25T17:53:08.079907+00:00"
 }
